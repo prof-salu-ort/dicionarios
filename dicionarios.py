@@ -1,4 +1,5 @@
 # CRIANDO UM DICIONARIO
+
 #forma literal
 pessoa_01 = {
     'nome' : 'Juca',
